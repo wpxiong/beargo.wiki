@@ -2,7 +2,7 @@ Roadmap:
   
   beargo mvc webframework is a fast web application framework
 
-##   and version1.0 provides the below function
+##   version1.0 provides the below function
   
   1. a fast Dynamic Request route
   2. HttpRequest Parameter Parse
@@ -16,7 +16,7 @@ Roadmap:
   9. supports multiple database transcation
   10. json, xml support
 
-  ## the next ver2.0 will include 
+## the next version 2.0 will include 
   1. validation framework
   2. multiple languages support
   3. websocket support
